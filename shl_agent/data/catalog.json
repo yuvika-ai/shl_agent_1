@@ -1,0 +1,192 @@
+[
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice knowledge test covering Java 8 language features for mid-level to professional individual contributor developer roles.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "Spring (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/spring-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring knowledge of the Spring core framework, AOP, the IOC container, and transaction management.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring knowledge of SQL queries, data manipulation, and transaction processing.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring knowledge of Python programming, databases, modules, and libraries.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/javascript-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring knowledge of JavaScript programming and its application in front-end development.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/net-mvc-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring knowledge of MVC architecture, validation, security, routing, and areas within the .NET framework.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "RESTful Web Services (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/restful-web-services-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring knowledge of REST architecture, handling requests and producing responses, entity translation, return types, security, filters, and interceptors.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "HTML/CSS (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/htmlcss-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test assessing front-end technology skills including HTML, CSS, JavaScript, jQuery, and related web technologies.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "name": "Marketing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/marketing-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring conceptual knowledge of marketing principles, market research, consumer behavior, brand management, sales management, channel management, and advertisement management.",
+    "duration_minutes": null,
+    "job_levels": ["Graduate", "Manager", "Mid-Professional", "Professional Individual Contributor", "Supervisor"]
+  },
+  {
+    "name": "Human Resources (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/human-resources-new/",
+    "test_types": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Multi-choice test measuring understanding of basic HR management concepts including planning, training and development, performance appraisal, compensation management, and organizational behavior.",
+    "duration_minutes": null,
+    "job_levels": ["Graduate", "Manager", "Mid-Professional", "Professional Individual Contributor", "Supervisor"]
+  },
+  {
+    "name": "Automata Front End",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-front-end/",
+    "test_types": ["S", "K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation-based test measuring front-end development capability across HTML, CSS, and JavaScript; the candidate codes three separate sections and views output live, and the result is manually scored.",
+    "duration_minutes": null,
+    "job_levels": ["Entry-Level", "Graduate", "Mid-Professional", "Professional Individual Contributor", "Manager"]
+  },
+  {
+    "name": "Occupational Personality Questionnaire OPQ32r",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "test_types": ["P"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "One of the most widely used measures of workplace behavioral style, giving hiring managers a framework for understanding how personality relates to job performance to support fast, well-informed people decisions.",
+    "duration_minutes": 25,
+    "job_levels": []
+  },
+  {
+    "name": "Verify - Numerical Ability",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Next-generation numerical ability test measuring the ability to derive numerical problems from written problems, calculate answers, and work with numerical data in a realistic workplace context. 20 minutes, 16 items.",
+    "duration_minutes": 20,
+    "job_levels": []
+  },
+  {
+    "name": "SHL Verify Interactive – Numerical Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Assesses how well a candidate comprehends numerical information presented in various formats.",
+    "duration_minutes": null,
+    "job_levels": ["Mid-Professional"]
+  },
+  {
+    "name": "SHL Verify Interactive Numerical Calculation",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-calculation/",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "description": "Measures a candidate's ability to work with numbers and apply appropriate math in different situations, including order of operations and identifying calculation errors; adaptive and well suited to entry-level roles.",
+    "duration_minutes": null,
+    "job_levels": ["Entry-Level"]
+  },
+  {
+    "name": "SHL Verify Interactive G+",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/shl-verify-interactive-g/",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "General cognitive ability test that also generates individual scores for deductive, inductive, and numerical reasoning alongside an overall general ability score. Most relevant for roles needing cognitive ability across multiple areas.",
+    "duration_minutes": 46,
+    "job_levels": []
+  },
+  {
+    "name": "SHL Verify Interactive - Inductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-inductive-reasoning/",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Evaluates a candidate's ability to identify specific patterns in data or situations and generalize that understanding to broader contexts.",
+    "duration_minutes": null,
+    "job_levels": []
+  },
+  {
+    "name": "Verify - Inductive Reasoning (2014)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-inductive-reasoning-2014/",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Logical reasoning test for candidates at all job levels, relevant to roles involving new concepts, ambiguous problem-solving, and pattern-based reasoning — e.g. senior sales, product development, and R&D roles.",
+    "duration_minutes": null,
+    "job_levels": []
+  },
+  {
+    "name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-reasoning",
+    "test_types": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures a candidate's ability to understand written information and evaluate arguments based on that information.",
+    "duration_minutes": null,
+    "job_levels": []
+  }
+]
